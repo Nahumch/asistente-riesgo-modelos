@@ -1,5 +1,5 @@
 {
-  "huella": "05fd394074ff4ec369ae49f4067335940818db76ccd7a0746e404fb8dd1a3c06",
+  "huella": "4530ad3d9a65cf109ae2e4a4efc4f5a2b7f372d06fd90a4e211c25163c8b1da9",
   "archivos": [
     {
       "ruta": ".gitignore",
@@ -108,8 +108,8 @@
     },
     {
       "ruta": "backend/asistente/utils/documentos.py",
-      "bytes": 4842,
-      "sha256": "1d1529cb397bfc2ab7a740bc2f3601c8101e7c378494727e7249f335508210d5"
+      "bytes": 5031,
+      "sha256": "d8c327c24f73c8c8944bdcc8864940485d4e46b15de556d9d2d52bac5932b861"
     },
     {
       "ruta": "backend/asistente/utils/tools.py",
@@ -218,8 +218,8 @@
     },
     {
       "ruta": "backend/pyproject.toml",
-      "bytes": 635,
-      "sha256": "07d85aaa6f7b08fa48d06b7ff37b423902b7e4cdb189bf294325ae81c136c385"
+      "bytes": 681,
+      "sha256": "123e0fe753538c092d816551bcbc9853ac2585094de3681895cc7db7b98d3d41"
     },
     {
       "ruta": "backend/recursos/indice_normativa.zip",
@@ -228,8 +228,8 @@
     },
     {
       "ruta": "backend/requirements.txt",
-      "bytes": 47038,
-      "sha256": "1d376cf9992d686dd713c58f183ec079fd6d9ede08936b2fb3055505cb848a33"
+      "bytes": 47361,
+      "sha256": "326790bb97605dac0c280b080a0933c0a67d99d15396474d0f8b16efc045e096"
     },
     {
       "ruta": "backend/tests/__init__.py",
@@ -258,8 +258,8 @@
     },
     {
       "ruta": "backend/tests/test_despliegue.py",
-      "bytes": 5199,
-      "sha256": "f7fd347a5de6d0cd8aedc7ccca710f32fe5965c78ce1164204001c828ed21dac"
+      "bytes": 6084,
+      "sha256": "b74529401f7930577fb5308c2d197cc0ea4db935da79a9dcd59e297c0fd0556f"
     },
     {
       "ruta": "backend/tests/test_observabilidad.py",
@@ -268,8 +268,8 @@
     },
     {
       "ruta": "backend/uv.lock",
-      "bytes": 232673,
-      "sha256": "c4b7a64de4151f160560fce6c033b474967851b81a77ecbc7527a33b48eb4695"
+      "bytes": 233860,
+      "sha256": "a530c68235a34a9bddcd930bb3e6a18a82c7ef6256c31a0e25f2b79180234fcf"
     },
     {
       "ruta": "frontend/.env.example",

@@ -69,6 +69,7 @@ dependencies = [
     { name = "langgraph-checkpoint-sqlite" },
     { name = "langsmith" },
     { name = "pypdf" },
+    { name = "pysqlite3", marker = "sys_platform == 'linux'" },
     { name = "python-dotenv" },
     { name = "requests" },
     { name = "tzdata" },
@@ -90,6 +91,7 @@ requires-dist = [
     { name = "langgraph-checkpoint-sqlite", specifier = ">=3.1.3" },
     { name = "langsmith", specifier = ">=0.15.0" },
     { name = "pypdf", specifier = ">=7.0.0" },
+    { name = "pysqlite3", marker = "sys_platform == 'linux'", specifier = ">=0.6.0" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "requests", specifier = ">=2.34.2" },
     { name = "tzdata", specifier = ">=2026.1" },
@@ -1443,6 +1445,16 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/89/7b/5dff016bef001c3556c5fdd7645ec80251b78bb496b049d2ab9ec497b087/pypdf-7.2.0.tar.gz", hash = "sha256:b2c637b6f0be3def1f762fd8be20118736bafdffc75badab80db003d7a9ed110", size = 7253070, upload-time = "2026-11-26T15:38:53.825Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/9d/b5/36b52010264f40f35fcd469f62586c0d88753c16682f2e156c42347f884b/pypdf-7.2.0-py3-none-any.whl", hash = "sha256:5edb9b033dd55cecead9303370e6854c1a3b979669bde1c46024cde0228405b1", size = 428449, upload-time = "2026-11-26T15:38:52.262Z" },
+]
+
+[[package]]
+name = "pysqlite3"
+version = "0.6.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/a5/4987f812f5dc6e7d37c333e889586aa2b01cba9c86b1dd7f712c871f5d88/pysqlite3-0.6.2.tar.gz", hash = "sha256:67b4a2c3e0f3b780cc8e5ac0efdc55a2bb99a63027070b4541eb8acd3dfb55ff", size = 41074, upload-time = "2026-11-05T14:55:47.763Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a0/c2/f08f611ba449397c99741b33472f7b2023b684a0aa17ab61ae223fcbce31/pysqlite3-0.6.2-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:ec394252d5bc7936fb8f8338d35a7c9b2d65a8bfedfd285be9ba469a31769f82", size = 4647734, upload-time = "2026-11-05T14:55:17.907Z" },
+    { url = "https://files.pythonhosted.org/packages/96/45/fe8104174eb1e357f00ffcb95e5e12ffe6c4a3e98e3b6e77a844956cb293/pysqlite3-0.6.2-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:5fd1a3631cd4cfbad5ec8adfac42a551b10d939cf083f4610dc4ff6bba1619c3", size = 4644060, upload-time = "2026-11-05T14:55:19.084Z" },
 ]
 
 [[package]]

@@ -2,6 +2,7 @@
 
 import json
 import sqlite3
+import sys
 import tempfile
 import unittest
 import zipfile
@@ -12,6 +13,7 @@ from unittest.mock import patch
 
 from asistente.configuracion import BACKEND
 from asistente.metricas import resumir
+from asistente.utils.documentos import conectar_indice
 from preparar_indice_despliegue import restaurar, verificar
 from paso8_verificar_despliegue import validar_url
 
@@ -59,6 +61,25 @@ class Metricas(unittest.TestCase):
         self.assertEqual(resumen["consultas_logicas_en_ventana"], 0)
         for campo in ("latencia_activa_p50_s", "tasa_error_final", "costo_reportado_usd", "utilidad_media"):
             self.assertIsNone(resumen[campo])
+
+
+class SQLiteVectorial(unittest.TestCase):
+    def test_python_sin_extensiones_usa_controlador_con_vectores(self):
+        import sqlite_vec
+
+        sin_extensiones = SimpleNamespace(Connection=object)
+        paquete_alternativo = SimpleNamespace(dbapi2=sqlite3)
+        with patch("asistente.utils.documentos.sqlite3", sin_extensiones), \
+                patch.dict(sys.modules, {"pysqlite3": paquete_alternativo}):
+            conexion = conectar_indice(":memory:")
+        try:
+            conexion.enable_load_extension(True)
+            sqlite_vec.load(conexion)
+            conexion.enable_load_extension(False)
+            distancia = conexion.execute("SELECT vec_distance_cosine('[1,0]', '[1,0]')").fetchone()[0]
+            self.assertAlmostEqual(distancia, 0)
+        finally:
+            conexion.close()
 
 
 class Publicacion(unittest.TestCase):

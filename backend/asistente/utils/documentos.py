@@ -52,13 +52,20 @@ def referencia(valor):
     return f"[{valor['fuente']}, {ubicacion}]"
 
 
+def conectar_indice(ruta):
+    motor = sqlite3
+    if not hasattr(motor.Connection, "enable_load_extension"):
+        from pysqlite3 import dbapi2 as motor
+    return motor.connect(ruta, check_same_thread=False, isolation_level=None)
+
+
 class Indice:
     def __init__(self, ruta=None, embeddings=None, crear=False, carpeta=DOCUMENTOS):
         self.ruta = Path(ruta or BACKEND / "documentos.db")
         self.carpeta = Path(carpeta)
         if not crear and not self.ruta.exists():
             raise ValueError("Falta el índice. Ejecuta paso1_indexar_normativa.py.")
-        self.conexion = sqlite3.connect(self.ruta, check_same_thread=False, isolation_level=None)
+        self.conexion = conectar_indice(self.ruta)
         self.conexion.execute("CREATE TABLE IF NOT EXISTS configuracion (clave TEXT PRIMARY KEY, valor TEXT NOT NULL)")
         self.embeddings = embeddings or OpenAIEmbeddings(model=MODELO_EMBEDDINGS, dimensions=DIMENSIONES,
                                                          request_timeout=45, max_retries=2)
