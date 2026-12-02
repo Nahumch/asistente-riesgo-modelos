@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+.uv-python/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+.langgraph_api/
+.pruebas_temporales/
+*.egg-info/
+**/secrets.toml
+.publicacion/
+

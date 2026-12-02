@@ -1,0 +1,16 @@
+codigo,nombre,riesgo,categoria,area_duena,correo_dueno,ultima_validacion,ultimo_seguimiento,estado
+MC-01,Score de admisión de consumo,crédito,alto,Modelos de Crédito Minorista,minorista@entidad.example,2025-12-15,2026-09-30,en uso
+MC-02,Score de comportamiento de tarjetas,crédito,alto,Modelos de Crédito Minorista,minorista@entidad.example,2025-10-20,2026-07-31,en uso con medidas de mitigación
+MC-03,Rating de empresas pyme,crédito,alto,Modelos de Crédito No Minorista,nominorista@entidad.example,2026-03-10,2026-09-30,en uso
+MC-04,PD de créditos hipotecarios,crédito,medio,Modelos de Crédito Minorista,minorista@entidad.example,2025-06-30,2026-06-30,en uso
+MC-05,LGD de consumo,crédito,medio,Modelos de Crédito Minorista,minorista@entidad.example,2024-11-28,2026-05-31,en uso
+MC-06,Pérdida esperada para provisiones NIIF 9,crédito,alto,Provisiones y Pérdida Esperada,provisiones@entidad.example,2026-01-31,2026-08-31,en uso
+MC-07,Score de cobranza temprana,crédito,bajo,Cobranzas,cobranzas@entidad.example,2024-02-15,2025-12-20,en uso
+MC-08,Score de originación vehicular (proveedor externo),crédito,medio,Modelos de Crédito Minorista,minorista@entidad.example,2025-08-20,2026-08-20,en uso
+MM-01,VaR de la cartera de negociación,mercado,alto,Riesgo de Mercado,mercado@entidad.example,2026-05-15,2026-09-30,en uso
+MM-02,Riesgo de tasa de interés en el libro bancario,mercado,medio,Riesgo de Mercado,mercado@entidad.example,2025-04-30,2026-04-30,en uso
+ML-01,Depósitos sin vencimiento contractual,liquidez,alto,Riesgo de Liquidez,liquidez@entidad.example,2025-11-30,2026-08-31,en uso
+ML-02,Escenarios de estrés de liquidez,liquidez,medio,Riesgo de Liquidez,liquidez@entidad.example,2025-09-15,2026-06-30,en uso
+MO-01,Estimación de pérdidas por riesgo operacional,operacional,bajo,Riesgo Operacional,operacional@entidad.example,2024-08-30,2025-12-15,en uso
+LA-01,Scoring de riesgo LAFT de clientes,LAFT,alto,Cumplimiento LAFT,laft@entidad.example,2025-12-01,2026-09-15,en uso
+LA-02,Reglas de alertas transaccionales LAFT,LAFT,medio,Cumplimiento LAFT,laft@entidad.example,2025-03-31,2026-03-31,en uso

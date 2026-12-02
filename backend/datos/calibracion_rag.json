@@ -1,0 +1,142 @@
+{
+  "fecha": "2026-12-01T21:30:29.435305-05:00",
+  "metrica": "similitud coseno",
+  "fragmentos": 652,
+  "consultas": [
+    {
+      "consulta": "¿Cuál es la frecuencia del seguimiento de modelos de categoría baja en la política interna?",
+      "pertinente": true,
+      "fragmentos": [
+        {
+          "referencia": "[politica-interna-riesgo-modelos.md, sección Categorización de los modelos]",
+          "puntaje": 0.5438970327377319
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 5]",
+          "puntaje": 0.5318669974803925
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 11]",
+          "puntaje": 0.49966520071029663
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 12]",
+          "puntaje": 0.472698450088501
+        }
+      ]
+    },
+    {
+      "consulta": "¿Cuál es el plazo para subsanar debilidades de prioridad media?",
+      "pertinente": true,
+      "fragmentos": [
+        {
+          "referencia": "[politica-interna-riesgo-modelos.md, sección Plazos de subsanación de debilidades]",
+          "puntaje": 0.736168384552002
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 14]",
+          "puntaje": 0.44482147693634033
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 15]",
+          "puntaje": 0.4213653802871704
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 12]",
+          "puntaje": 0.41606223583221436
+        }
+      ]
+    },
+    {
+      "consulta": "Board of directors and senior management model risk management responsibilities",
+      "pertinente": true,
+      "fragmentos": [
+        {
+          "referencia": "[occ-2011-12-model-risk-management.pdf, p. 17]",
+          "puntaje": 0.7428856790065765
+        },
+        {
+          "referencia": "[occ-2011-12-model-risk-management.pdf, p. 17]",
+          "puntaje": 0.7426339089870453
+        },
+        {
+          "referencia": "[occ-2011-12-model-risk-management.pdf, p. 17]",
+          "puntaje": 0.6667213141918182
+        },
+        {
+          "referencia": "[amf-2025-model-risk-guideline-borrador.pdf, p. 2]",
+          "puntaje": 0.6603969633579254
+        }
+      ]
+    },
+    {
+      "consulta": "¿Cuál es la receta del arroz con pollo?",
+      "pertinente": false,
+      "fragmentos": [
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 3]",
+          "puntaje": 0.1468653678894043
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 17]",
+          "puntaje": 0.13275057077407837
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 12]",
+          "puntaje": 0.1313522458076477
+        },
+        {
+          "referencia": "[politica-interna-riesgo-modelos.md, sección Introducción]",
+          "puntaje": 0.12396544218063354
+        }
+      ]
+    },
+    {
+      "consulta": "¿Quién ganó el campeonato mundial de fútbol de 1998?",
+      "pertinente": false,
+      "fragmentos": [
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 4]",
+          "puntaje": 0.11385840177536011
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 4]",
+          "puntaje": 0.11324316263198853
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 16]",
+          "puntaje": 0.10311394929885864
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 12]",
+          "puntaje": 0.0995747447013855
+        }
+      ]
+    },
+    {
+      "consulta": "¿Cuáles son las dosis para tratar la gripe con antibióticos?",
+      "pertinente": false,
+      "fragmentos": [
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 3]",
+          "puntaje": 0.19835549592971802
+        },
+        {
+          "referencia": "[politica-interna-riesgo-modelos.md, sección Frecuencia de validación periódica y de seguimiento]",
+          "puntaje": 0.19588160514831543
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 3]",
+          "puntaje": 0.187758207321167
+        },
+        {
+          "referencia": "[sbs-0053-2023-riesgo-de-modelos.pdf, p. 4]",
+          "puntaje": 0.18178558349609375
+        }
+      ]
+    }
+  ],
+  "huella": "bbf50483fc30d54c7d6a41675f6ec03d3ad8b54b636d3cb8ced25b25e5c236d5",
+  "estado": "listo",
+  "umbral": 0.371126264333725
+}

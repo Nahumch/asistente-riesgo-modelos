@@ -1,0 +1,348 @@
+{
+  "huella": "4f62f3f5cc17188965e1bf5d726362ae94cdbee4a62b7421568720299c2e8e59",
+  "archivos": [
+    {
+      "ruta": ".gitignore",
+      "bytes": 170,
+      "sha256": "38094d8a1793fe18299a4bb2b3fb11fc7182631c8e137b05ce5b9a6258d158b1"
+    },
+    {
+      "ruta": ".streamlit/config.toml",
+      "bytes": 176,
+      "sha256": "60c06504690bfb784049eba923977c135b3680afa9ed3b5766c56f098eed4105"
+    },
+    {
+      "ruta": "DESPLIEGUE.md",
+      "bytes": 7480,
+      "sha256": "a8be09b9f0682b1346828a7ba4193ea59663fe9d56aa1c68fc3ad596569a39d2"
+    },
+    {
+      "ruta": "README.md",
+      "bytes": 2339,
+      "sha256": "62cbd16957296f43d62d58674671ff71f1abfe0e085ca0e149dae25ad54f4e4d"
+    },
+    {
+      "ruta": "backend/.env.example",
+      "bytes": 471,
+      "sha256": "cdd4e9724eee4710149ac472e1587f77250ecb4746fd20baf249300740165246"
+    },
+    {
+      "ruta": "backend/.python-version",
+      "bytes": 6,
+      "sha256": "9ea280e4c89d3f302c1e8b3e5e7db91c46bec0fe761356ae90f32aaf0dbe0e8b"
+    },
+    {
+      "ruta": "backend/README.md",
+      "bytes": 6598,
+      "sha256": "bc292d53727c91c086805563fcd480898245ca960b2ad7c834c41fd616a61542"
+    },
+    {
+      "ruta": "backend/api/__init__.py",
+      "bytes": 56,
+      "sha256": "9a7b33e07c28ca88c86af4f41dc7f96947462ffc4b791783beb7771ea0aca82d"
+    },
+    {
+      "ruta": "backend/api/esquemas.py",
+      "bytes": 1794,
+      "sha256": "aaf3900b21f69a88c5a217a222ddbe7eda2b19097033c4aa3f961a644c9d2bba"
+    },
+    {
+      "ruta": "backend/api/main.py",
+      "bytes": 7281,
+      "sha256": "23e038761510cde7bd1ff786b9361f750739fcfb4228b8dbae0cc3d407b58404"
+    },
+    {
+      "ruta": "backend/asistente/__init__.py",
+      "bytes": 53,
+      "sha256": "f7637fd9fc1e61c1b2ee33c8d8e0a83903010e8808d2c7dc96944ce2c291046e"
+    },
+    {
+      "ruta": "backend/asistente/agent.py",
+      "bytes": 3030,
+      "sha256": "8578b050d57025434e2da09a53b8b806244227eea485158971c4ecb9b300e6c8"
+    },
+    {
+      "ruta": "backend/asistente/almacen.py",
+      "bytes": 7783,
+      "sha256": "3deae47e74d94b9e5d94c453af693b17904cebd36bc328aa34bf40e8dbd7022f"
+    },
+    {
+      "ruta": "backend/asistente/configuracion.py",
+      "bytes": 781,
+      "sha256": "b364fe7c266d3335ee4e8a44e561e2a49804e8ff79e54a2da7e588cd58d4f16f"
+    },
+    {
+      "ruta": "backend/asistente/evaluacion.py",
+      "bytes": 8083,
+      "sha256": "6e0944bf7ad32147129367b83ca5bc5aa5dc5f96d5fd803f0bd4eb94106fd3cb"
+    },
+    {
+      "ruta": "backend/asistente/inspeccion.py",
+      "bytes": 797,
+      "sha256": "f514f60d1f8cb94d4a9b07cec15867e719fb67cedc51543aad3359dc78466c09"
+    },
+    {
+      "ruta": "backend/asistente/local.py",
+      "bytes": 8627,
+      "sha256": "8383cf113fb868fc153f30a07cfde9b478e75a0db929dca87a8d02251a1b08b0"
+    },
+    {
+      "ruta": "backend/asistente/metricas.py",
+      "bytes": 4225,
+      "sha256": "abfb2918b6b822e80b465941865f356986abf9c86937e3dd2730d3d97cc4d13a"
+    },
+    {
+      "ruta": "backend/asistente/observabilidad.py",
+      "bytes": 3047,
+      "sha256": "a8eb4169e46831a24704dc40285a9160d56db3343dd8f225c764cf93fbd184ff"
+    },
+    {
+      "ruta": "backend/asistente/privacidad.py",
+      "bytes": 695,
+      "sha256": "9cbfb009a64c963b3685e09e66a074131d3b1ebc021286054c2b699caedad67a"
+    },
+    {
+      "ruta": "backend/asistente/utils/__init__.py",
+      "bytes": 54,
+      "sha256": "e3faffb5682e0069996bac21eb0b3151f969263ad8cf0ec46eefb47a5571f4b4"
+    },
+    {
+      "ruta": "backend/asistente/utils/documentos.py",
+      "bytes": 4842,
+      "sha256": "1d1529cb397bfc2ab7a740bc2f3601c8101e7c378494727e7249f335508210d5"
+    },
+    {
+      "ruta": "backend/asistente/utils/tools.py",
+      "bytes": 9454,
+      "sha256": "90f0ba3ed821a7a85eaf3bbec07708ef4d20c7546cfac43f68f0fa77d100db29"
+    },
+    {
+      "ruta": "backend/datos/calibracion_rag.json",
+      "bytes": 4689,
+      "sha256": "ff112a7851dd93ee20787585f785d738a252c208d06830f896c039821bcfd217"
+    },
+    {
+      "ruta": "backend/datos/escenarios_evaluacion.json",
+      "bytes": 6444,
+      "sha256": "4f5a6b7fe7af1b5b8fc74ad441913cdc06ebf50a295900f8fc01d2d2ee220658"
+    },
+    {
+      "ruta": "backend/datos/inventario_modelos.csv",
+      "bytes": 2126,
+      "sha256": "901c8193d6875b2b07d01b91a53f7b6d6e300f439525c158b1e05528592f25df"
+    },
+    {
+      "ruta": "backend/documentos/amf-2025-model-risk-guideline-borrador.pdf",
+      "bytes": 465191,
+      "sha256": "756625c8e4cdb80d944a0dfb8b1e472f2220fe191f1975a7097cac1f4f97dd9b"
+    },
+    {
+      "ruta": "backend/documentos/bis-fsi-63-regulating-ai.pdf",
+      "bytes": 872161,
+      "sha256": "e0c9275e8dcabb65bc3261f1d930c4f93796fcea6133a569a43338e9f783adce"
+    },
+    {
+      "ruta": "backend/documentos/iia-2018-auditing-model-risk.pdf",
+      "bytes": 585535,
+      "sha256": "5cfa44fb4e57e09f7a1127b2b096c90e437eda4b8e762d8c7ff356ed0782e19b"
+    },
+    {
+      "ruta": "backend/documentos/occ-2011-12-model-risk-management.pdf",
+      "bytes": 159116,
+      "sha256": "c08145888d0280f9831b375521dc8e5a75ce580922caebf42c9e2a03de991bee"
+    },
+    {
+      "ruta": "backend/documentos/politica-interna-riesgo-modelos.md",
+      "bytes": 2634,
+      "sha256": "03018ac69f7dee9933ad50b31d604c5c3ab5dc486f673f2d3ffabbbaec2d61dc"
+    },
+    {
+      "ruta": "backend/documentos/sbs-0053-2023-riesgo-de-modelos.pdf",
+      "bytes": 392213,
+      "sha256": "296925c7abad30b17276d33cf05b554b40660c9bda0e9ef6924242eda1de3ddf"
+    },
+    {
+      "ruta": "backend/paso0_verificar_entorno.py",
+      "bytes": 5364,
+      "sha256": "e3497dc00d72f03c138e71d15aca3e42a05a6af5d53132335ea13ac7fd3cc71e"
+    },
+    {
+      "ruta": "backend/paso1_indexar_normativa.py",
+      "bytes": 3598,
+      "sha256": "2c30eb2f059531ce1745ad1d12a33011587fc9b0d36e18e84b2265e2e205bf92"
+    },
+    {
+      "ruta": "backend/paso2_probar_agente.py",
+      "bytes": 2424,
+      "sha256": "60d13420be48fe26a944f225c8270750db31a6ac1bffbaa8f6b0ee056bb713fe"
+    },
+    {
+      "ruta": "backend/paso3_configurar_langsmith.py",
+      "bytes": 1439,
+      "sha256": "28778059439e825a6ed7acb0295b78380b8086d16a8faeb7991f9a120b31a542"
+    },
+    {
+      "ruta": "backend/paso4_evaluar_escenarios.py",
+      "bytes": 5073,
+      "sha256": "5efc22b4d5074bf6a6df3f3f54c8657870ca336a977be9c58b2a776fd318f83d"
+    },
+    {
+      "ruta": "backend/paso5_evaluar_con_juez.py",
+      "bytes": 3850,
+      "sha256": "68b4b424295ab5d4279e24afcf6d8ea27667bee93b23bfa246e0ca67363b35d2"
+    },
+    {
+      "ruta": "backend/paso6_revisar_trazas.py",
+      "bytes": 3659,
+      "sha256": "729cad9abd94019ac87ea704d2e7ae611d860c3295c7fed1b974176d9004e4f2"
+    },
+    {
+      "ruta": "backend/paso7_metricas_de_produccion.py",
+      "bytes": 2768,
+      "sha256": "959c0bdbd1b8c7d342838610b3707c40463ea4baf9e67117b0de93aacdd27e37"
+    },
+    {
+      "ruta": "backend/paso8_verificar_despliegue.py",
+      "bytes": 5586,
+      "sha256": "0966ac7d10e05c6dabd5261386f54132ffe184b2a118cad8a9951996b7b02a3a"
+    },
+    {
+      "ruta": "backend/preparar_acceso_local.py",
+      "bytes": 1141,
+      "sha256": "987cb7c847ced845658d721309d8e5c45eb7427237cfbef932dc1c73c7d60397"
+    },
+    {
+      "ruta": "backend/preparar_indice_despliegue.py",
+      "bytes": 4560,
+      "sha256": "b4c90017186a2c4724278f1ef8e23a8deffd26a3c92199a730be71e6ed630ddd"
+    },
+    {
+      "ruta": "backend/pyproject.toml",
+      "bytes": 635,
+      "sha256": "07d85aaa6f7b08fa48d06b7ff37b423902b7e4cdb189bf294325ae81c136c385"
+    },
+    {
+      "ruta": "backend/recursos/indice_normativa.zip",
+      "bytes": 2889311,
+      "sha256": "73fdffb5e374434484cd1a7e31a862d0e8aeaaca8e3dc60fdaf55df8d7dd67e8"
+    },
+    {
+      "ruta": "backend/requirements.txt",
+      "bytes": 47038,
+      "sha256": "1d376cf9992d686dd713c58f183ec079fd6d9ede08936b2fb3055505cb848a33"
+    },
+    {
+      "ruta": "backend/tests/__init__.py",
+      "bytes": 86,
+      "sha256": "72889984b78dd4eb57f6b28419ad3ea31526641f7556955396448121ad68674e"
+    },
+    {
+      "ruta": "backend/tests/smoke_langsmith_real.py",
+      "bytes": 6614,
+      "sha256": "09fb154b905b10a3d9d2b9e63e5010238a5331a6a3edfde3b8befc35573ccb64"
+    },
+    {
+      "ruta": "backend/tests/smoke_modelo_real.py",
+      "bytes": 3632,
+      "sha256": "19c6eac72d2ad0f14b01e2b9d743784ac8af14f0d6baaf9b059055d2011f3429"
+    },
+    {
+      "ruta": "backend/tests/test_api.py",
+      "bytes": 9630,
+      "sha256": "616ceb4475889f68819ba77c23e95b44b7eb04028f86cced4ace4999f8280811"
+    },
+    {
+      "ruta": "backend/tests/test_controles.py",
+      "bytes": 10946,
+      "sha256": "bd0aa2f97a4c2fd59b3b5418e00f35f0fd5c77a60b9c8530ee59267b9e32fff6"
+    },
+    {
+      "ruta": "backend/tests/test_despliegue.py",
+      "bytes": 5199,
+      "sha256": "f7fd347a5de6d0cd8aedc7ccca710f32fe5965c78ce1164204001c828ed21dac"
+    },
+    {
+      "ruta": "backend/tests/test_observabilidad.py",
+      "bytes": 7582,
+      "sha256": "059b01095a0937006f5d43528cd2e27e97680a6e8b37b6f04d4637be717159fb"
+    },
+    {
+      "ruta": "backend/uv.lock",
+      "bytes": 232673,
+      "sha256": "c4b7a64de4151f160560fce6c033b474967851b81a77ecbc7527a33b48eb4695"
+    },
+    {
+      "ruta": "frontend/.env.example",
+      "bytes": 46,
+      "sha256": "22bda286fe2df49fe1b011fca793a902c482d08f9f16b4794fe30e85718c8f21"
+    },
+    {
+      "ruta": "frontend/.python-version",
+      "bytes": 6,
+      "sha256": "9ea280e4c89d3f302c1e8b3e5e7db91c46bec0fe761356ae90f32aaf0dbe0e8b"
+    },
+    {
+      "ruta": "frontend/.streamlit/config.toml",
+      "bytes": 177,
+      "sha256": "f451199bb908b205207876c65667fe95bf3747b29aaf1b3b16c3b7c812665a35"
+    },
+    {
+      "ruta": "frontend/README.md",
+      "bytes": 2144,
+      "sha256": "a7d1978e253fa0f047a5e4dd61a428cd952d901933e85c1d2421155d680346f3"
+    },
+    {
+      "ruta": "frontend/app.py",
+      "bytes": 11232,
+      "sha256": "0807a0c15d3c8c7065a1795de321faecdc9e1b94e0f5b9b29fb0122caf8f4fe4"
+    },
+    {
+      "ruta": "frontend/cliente.py",
+      "bytes": 2329,
+      "sha256": "562a3f1aeecd79f8a5eaa64cf6176285e2feaf73c45cec1383a52da6fc5e8439"
+    },
+    {
+      "ruta": "frontend/pyproject.toml",
+      "bytes": 243,
+      "sha256": "91ed373098370194da3bf3ff0cdca08914d97fe816552a959a59b9c4518e4fed"
+    },
+    {
+      "ruta": "frontend/requirements.txt",
+      "bytes": 21335,
+      "sha256": "8d02a18ce97387d4e95692be79f2655323f0522257cfe86e431fa323477304b8"
+    },
+    {
+      "ruta": "frontend/tests/__init__.py",
+      "bytes": 66,
+      "sha256": "38ed6b7c184ba6b3dcc2d0d8a3794782c017cdcb784f07e1c3eb3bccd6f18231"
+    },
+    {
+      "ruta": "frontend/tests/smoke_web_real.py",
+      "bytes": 3665,
+      "sha256": "adeda0c3cb779840d8b6bf5f96be9fc9adfc0248bf7bee3eceaabbc1389d8d7b"
+    },
+    {
+      "ruta": "frontend/tests/test_interfaz.py",
+      "bytes": 7250,
+      "sha256": "e1bfccd3c366a168d5ca1d859f5debab9b754492faaac0c693123ce0c7d67ceb"
+    },
+    {
+      "ruta": "frontend/uv.lock",
+      "bytes": 78320,
+      "sha256": "6091ee1adc618defceb016ec9bdb12bb3be88c579d0c9b74b3fb55a1d795b33e"
+    },
+    {
+      "ruta": "render.yaml",
+      "bytes": 1114,
+      "sha256": "7d6ab6bef6cd62cfd7cb1e7e86f3516a2b73cf6f4d50759273443acfcd770d88"
+    }
+  ],
+  "credenciales_reales_detectadas": false,
+  "excluidos": [
+    ".env privados",
+    "estado SQLite",
+    ".venv",
+    "resultados y trazas de cuentas",
+    "cachés"
+  ]
+}
