@@ -1,5 +1,5 @@
 {
-  "huella": "4530ad3d9a65cf109ae2e4a4efc4f5a2b7f372d06fd90a4e211c25163c8b1da9",
+  "huella": "e257b25e4f5585def9969cdeed5f1c8866981de493eafb81367b6f53057bcdc8",
   "archivos": [
     {
       "ruta": ".gitignore",
@@ -13,8 +13,8 @@
     },
     {
       "ruta": "DESPLIEGUE.md",
-      "bytes": 7480,
-      "sha256": "a8be09b9f0682b1346828a7ba4193ea59663fe9d56aa1c68fc3ad596569a39d2"
+      "bytes": 8245,
+      "sha256": "5fe4594c1ac243bca263a968d3e7e5048d5e8fc3ee687af505e7d37eaebcadb8"
     },
     {
       "ruta": "README.md",
@@ -58,8 +58,8 @@
     },
     {
       "ruta": "backend/asistente/agent.py",
-      "bytes": 3030,
-      "sha256": "8578b050d57025434e2da09a53b8b806244227eea485158971c4ecb9b300e6c8"
+      "bytes": 3529,
+      "sha256": "65e44a64bf83344c6346cc325700da4975df17507e9ee1a779582509bff0aedd"
     },
     {
       "ruta": "backend/asistente/almacen.py",
@@ -207,6 +207,11 @@
       "sha256": "0966ac7d10e05c6dabd5261386f54132ffe184b2a118cad8a9951996b7b02a3a"
     },
     {
+      "ruta": "backend/paso9_comparar_mejora.py",
+      "bytes": 2716,
+      "sha256": "d5b4a6efd129566491cfd44af8fec7c098c37d055accf963de21bef8af9ab699"
+    },
+    {
       "ruta": "backend/preparar_acceso_local.py",
       "bytes": 1141,
       "sha256": "987cb7c847ced845658d721309d8e5c45eb7427237cfbef932dc1c73c7d60397"
@@ -334,7 +339,7 @@
     {
       "ruta": "render.yaml",
       "bytes": 1114,
-      "sha256": "7d6ab6bef6cd62cfd7cb1e7e86f3516a2b73cf6f4d50759273443acfcd770d88"
+      "sha256": "7ba390650064635d9b89dc25626ba95ffb3c8f9779533cc57201251b9e4992df"
     }
   ],
   "credenciales_reales_detectadas": false,

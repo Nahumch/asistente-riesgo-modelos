@@ -1,5 +1,9 @@
 # Despliegue del piloto
 
+Estado verificado del 1 de diciembre de 2026: backend y frontend Streamlit publicados en servicios separados Render Free, región Oregon. Frontend: https://asistente-riesgo-modelos-web.onrender.com. Backend: https://asistente-riesgo-modelos-api-itkf.onrender.com. El frontend se publicó en Render para permitir la prueba de usuario dentro del plazo; Streamlit Community Cloud queda como alternativa de alojamiento.
+
+El Python nativo de Render no expone `enable_load_extension`; el índice utiliza `pysqlite3` solo cuando falta ese soporte. La dependencia Linux queda fijada en uv.lock y requirements.txt. La comparación focal v2 usa A01/A02/A03 y tres regresiones del mismo dataset, con fecha fija y estado aislado; no reemplaza la línea base de 20 escenarios.
+
 La aceptación de Render + Streamlit fue confirmada por el estudiante el 1 de diciembre de 2026. LangSmith se utiliza para observar y evaluar este despliegue. El entorno `production` identifica el piloto académico publicado, con datos ficticios.
 
 ## 1. Repositorio

@@ -34,4 +34,4 @@ services:
       - key: LANGSMITH_AGENT_ENVIRONMENT
         value: production
       - key: VERSION_AGENTE
-        value: v1
+        value: v2

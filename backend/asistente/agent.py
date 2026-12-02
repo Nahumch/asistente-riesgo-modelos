@@ -1,6 +1,7 @@
 """Construcción del agente local, independiente de la terminal y la web."""
 
 from datetime import datetime
+import os
 from zoneinfo import ZoneInfo
 
 from langchain.agents import create_agent
@@ -33,7 +34,11 @@ Responde brevemente, conservando la información y las citas necesarias para com
 def instrucciones(request):
     contexto = request.runtime.context
     fecha = contexto.fecha if contexto else datetime.now(ZoneInfo("America/Lima")).date().isoformat()
-    return SISTEMA + f"\nFecha de referencia en Lima para este turno: {fecha}."
+    avisos = ("\nCuando soliciten preparar o enviar un aviso y pidan aprobarlo antes, debes llamar a enviar_aviso "
+              "con el borrador completo después de revisar inventario y plazos. La herramienta activa la revisión humana. "
+              "Una pregunta de aprobación escrita en tu respuesta no sustituye esa llamada. Si el usuario rechaza, "
+              "no vuelvas a proponer ni ejecutar el mismo aviso.") if os.getenv("VERSION_AGENTE", "v1") == "v2" else ""
+    return SISTEMA + avisos + f"\nFecha de referencia en Lima para este turno: {fecha}."
 
 
 def armar_agente(indice, registro, checkpointer=None, store=None, modelo=None):
