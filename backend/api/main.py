@@ -7,8 +7,11 @@ Cómo se ejecuta:
 """
 
 import hmac
+import logging
 import os
+import traceback
 from contextlib import asynccontextmanager
+from pathlib import Path
 from uuid import UUID
 
 from fastapi import Depends, FastAPI, HTTPException, Query
@@ -35,12 +38,17 @@ def crear_app(fabrica=SesionLocal, clave=None, entorno=None):
         try:
             if entorno == "production" and not clave:
                 app.state.incidencia = "Falta la clave de acceso al servicio."
+                logging.getLogger(__name__).error("Arranque cerrado: falta CLAVE_API.")
             else:
                 try:
                     app.state.sesion = fabrica()
                     app.state.sesion.canal = "web"
                 except Exception as error:
                     app.state.incidencia = f"Recursos locales no preparados ({type(error).__name__})."
+                    origen = " > ".join(f"{Path(m.filename).name}:{m.lineno}:{m.name}"
+                                        for m in traceback.extract_tb(error.__traceback__)[-4:])
+                    logging.getLogger(__name__).error("Arranque cerrado (%s); origen=%s",
+                                                      type(error).__name__, origen)
             yield
         finally:
             if app.state.sesion is not None:

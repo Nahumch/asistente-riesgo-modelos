@@ -1,5 +1,5 @@
 {
-  "huella": "4f62f3f5cc17188965e1bf5d726362ae94cdbee4a62b7421568720299c2e8e59",
+  "huella": "05fd394074ff4ec369ae49f4067335940818db76ccd7a0746e404fb8dd1a3c06",
   "archivos": [
     {
       "ruta": ".gitignore",
@@ -48,8 +48,8 @@
     },
     {
       "ruta": "backend/api/main.py",
-      "bytes": 7281,
-      "sha256": "23e038761510cde7bd1ff786b9361f750739fcfb4228b8dbae0cc3d407b58404"
+      "bytes": 7784,
+      "sha256": "b8c531d0f95c7cceeef7091de1387a84ec4f186fdb51e50c9aa1daced882558b"
     },
     {
       "ruta": "backend/asistente/__init__.py",
@@ -248,8 +248,8 @@
     },
     {
       "ruta": "backend/tests/test_api.py",
-      "bytes": 9630,
-      "sha256": "616ceb4475889f68819ba77c23e95b44b7eb04028f86cced4ace4999f8280811"
+      "bytes": 10305,
+      "sha256": "98ebc5237831d30917c8e4e22e5b75382c3920b1f9e52a665776c1eed3443d79"
     },
     {
       "ruta": "backend/tests/test_controles.py",

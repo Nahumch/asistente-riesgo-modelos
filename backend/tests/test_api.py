@@ -166,6 +166,21 @@ class API(unittest.TestCase):
             self.assertEqual(self.modelo.posicion, 0)
 
 
+class ArranqueAPI(unittest.TestCase):
+    def test_fallo_registra_origen_sin_mensaje_privado(self):
+        def fabrica():
+            raise RuntimeError("contenido-privado-ficticio")
+
+        with self.assertLogs("api.main", level="ERROR") as registro:
+            with TestClient(crear_app(fabrica, clave=CLAVE_PRUEBA, entorno="production")) as cliente:
+                respuesta = cliente.get("/salud")
+        self.assertEqual(respuesta.status_code, 503)
+        salida = " ".join(registro.output)
+        self.assertIn("RuntimeError", salida)
+        self.assertIn("test_api.py", salida)
+        self.assertNotIn("contenido-privado-ficticio", salida + respuesta.text)
+
+
 if __name__ == "__main__":
     unittest.main()
 
